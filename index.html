@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI & Data Science Preparation Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            background: #f4f6f9;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+            color: #fff;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.85;
+            max-width: 650px;
+            margin: 0 auto;
+        }
+
+        nav {
+            background: #16213e;
+            padding: 14px 20px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+
+        nav a {
+            color: #e0e0e0;
+            text-decoration: none;
+            margin: 0 18px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #53d8fb;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 12px;
+            padding: 35px 40px;
+            margin-bottom: 35px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+        }
+
+        .card h2 {
+            font-size: 1.8rem;
+            color: #0f3460;
+            margin-bottom: 18px;
+            border-left: 5px solid #53d8fb;
+            padding-left: 15px;
+        }
+
+        .card h3 {
+            font-size: 1.25rem;
+            color: #16213e;
+            margin: 20px 0 10px;
+        }
+
+        .card p {
+            margin-bottom: 14px;
+            color: #555;
+        }
+
+        .card ul {
+            margin: 10px 0 18px 25px;
+            color: #555;
+        }
+
+        .card ul li {
+            margin-bottom: 8px;
+        }
+
+        .roadmap {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 24px;
+            margin-top: 20px;
+        }
+
+        .roadmap-step {
+            background: linear-gradient(135deg, #e8f4f8, #f0f4ff);
+            border-radius: 10px;
+            padding: 25px;
+            border-left: 4px solid #0f3460;
+            transition: transform 0.3s;
+        }
+
+        .roadmap-step:hover {
+            transform: translateY(-4px);
+        }
+
+        .roadmap-step .step-num {
+            display: inline-block;
+            background: #0f3460;
+            color: #fff;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 36px;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        .roadmap-step h4 {
+            color: #16213e;
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+        }
+
+        .roadmap-step p {
+            font-size: 0.95rem;
+            color: #666;
+        }
+
+        .resources-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .resource-item {
+            background: #f9fbfd;
+            border: 1px solid #e0e8f0;
+            border-radius: 8px;
+            padding: 20px;
+        }
+
+        .resource-item h4 {
+            color: #0f3460;
+            margin-bottom: 8px;
+        }
+
+        .resource-item p {
+            font-size: 0.93rem;
+            color: #666;
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, #0f3460, #1a1a2e);
+            color: #fff;
+            border-radius: 12px;
+            padding: 35px 40px;
+            margin-bottom: 35px;
+            text-align: center;
+        }
+
+        .highlight-box h2 {
+            font-size: 1.6rem;
+            margin-bottom: 12px;
+            border: none;
+            padding: 0;
+            color: #53d8fb;
+        }
+
+        .highlight-box p {
+            color: #ccc;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        footer {
+            background: #1a1a2e;
+            color: #aaa;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 40px;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 1.8rem;
+            }
+
+            nav a {
+                margin: 0 10px;
+                font-size: 0.9rem;
+            }
+
+            .card {
+                padding: 25px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>AI & Data Science Preparation</h1>
+        <p>Your complete guide to building a career in Artificial Intelligence and Data Science — from fundamentals to advanced topics.</p>
+    </header>
+
+    <nav>
+        <a href="#overview">Overview</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#skills">Key Skills</a>
+        <a href="#resources">Resources</a>
+        <a href="#tips">Tips</a>
+    </nav>
+
+    <div class="container">
+
+        <!-- Overview -->
+        <section id="overview" class="card">
+            <h2>Why AI & Data Science?</h2>
+            <p>Artificial Intelligence and Data Science are reshaping industries worldwide. From healthcare and finance to entertainment and transportation, data-driven decision-making and intelligent systems are becoming the backbone of modern business.</p>
+            <p>Whether you are a student, a working professional looking to switch careers, or someone passionate about technology, preparing for AI and Data Science opens doors to some of the most impactful and rewarding roles in the tech industry.</p>
+            <h3>Career Opportunities</h3>
+            <ul>
+                <li><strong>Data Scientist</strong> — Analyze complex datasets to extract actionable insights</li>
+                <li><strong>Machine Learning Engineer</strong> — Build and deploy ML models at scale</li>
+                <li><strong>AI Research Scientist</strong> — Push the boundaries of what machines can learn</li>
+                <li><strong>Data Analyst</strong> — Transform raw data into meaningful reports and dashboards</li>
+                <li><strong>MLOps Engineer</strong> — Bridge the gap between ML development and production</li>
+                <li><strong>NLP / Computer Vision Engineer</strong> — Specialize in language or visual AI</li>
+            </ul>
+        </section>
+
+        <!-- Roadmap -->
+        <section id="roadmap" class="card">
+            <h2>Preparation Roadmap</h2>
+            <p>Follow this step-by-step roadmap to systematically build your AI & Data Science expertise.</p>
+            <div class="roadmap">
+                <div class="roadmap-step">
+                    <span class="step-num">1</span>
+                    <h4>Mathematics & Statistics</h4>
+                    <p>Master linear algebra, probability, statistics, and calculus — the mathematical foundations of every ML algorithm.</p>
+                </div>
+                <div class="roadmap-step">
+                    <span class="step-num">2</span>
+                    <h4>Programming (Python / R)</h4>
+                    <p>Get comfortable with Python — the dominant language in data science. Learn libraries like NumPy, Pandas, and Matplotlib.</p>
+                </div>
+                <div class="roadmap-step">
+                    <span class="step-num">3</span>
+                    <h4>Data Analysis & Visualization</h4>
+                    <p>Learn exploratory data analysis (EDA), data cleaning, and visualization techniques using tools like Seaborn and Plotly.</p>
+                </div>
+                <div class="roadmap-step">
+                    <span class="step-num">4</span>
+                    <h4>Machine Learning</h4>
+                    <p>Study supervised & unsupervised learning, model evaluation, feature engineering, and popular algorithms (regression, trees, SVM, etc.).</p>
+                </div>
+                <div class="roadmap-step">
+                    <span class="step-num">5</span>
+                    <h4>Deep Learning & AI</h4>
+                    <p>Dive into neural networks, CNNs, RNNs, transformers, and frameworks like TensorFlow and PyTorch.</p>
+                </div>
+                <div class="roadmap-step">
+                    <span class="step-num">6</span>
+                    <h4>Projects & Portfolio</h4>
+                    <p>Build real-world projects, contribute to open source, participate in Kaggle competitions, and create a strong GitHub portfolio.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Key Skills -->
+        <section id="skills" class="card">
+            <h2>Essential Skills to Master</h2>
+
+            <h3>Technical Skills</h3>
+            <ul>
+                <li><strong>Python Programming</strong> — Core language for data science & ML workflows</li>
+                <li><strong>SQL & Databases</strong> — Querying and managing structured data efficiently</li>
+                <li><strong>Machine Learning Algorithms</strong> — Regression, classification, clustering, ensemble methods</li>
+                <li><strong>Deep Learning Frameworks</strong> — TensorFlow, PyTorch, Keras</li>
+                <li><strong>Data Wrangling</strong> — Pandas, NumPy for cleaning and transforming data</li>
+                <li><strong>Big Data Tools</strong> — Spark, Hadoop for large-scale data processing</li>
+                <li><strong>Cloud Platforms</strong> — AWS, GCP, or Azure for deploying ML solutions</li>
+                <li><strong>Version Control</strong> — Git and GitHub for collaboration</li>
+            </ul>
+
+            <h3>Soft Skills</h3>
+            <ul>
+                <li><strong>Analytical Thinking</strong> — Break down problems logically</li>
+                <li><strong>Communication</strong> — Present data findings to non-technical stakeholders</li>
+                <li><strong>Curiosity</strong> — Stay eager to explore data and discover patterns</li>
+                <li><strong>Business Acumen</strong> — Understand the domain you are solving problems in</li>
+            </ul>
+        </section>
+
+        <!-- Highlight -->
+        <div class="highlight-box">
+            <h2>Consistency is the Key</h2>
+            <p>Data Science is a marathon, not a sprint. Dedicate time daily to learning, coding, and building projects. Small consistent steps lead to remarkable progress over time.</p>
+        </div>
+
+        <!-- Resources -->
+        <section id="resources" class="card">
+            <h2>Recommended Resources</h2>
+            <p>Here are some of the best resources to accelerate your AI & Data Science journey.</p>
+            <div class="resources-grid">
+                <div class="resource-item">
+                    <h4>Online Courses</h4>
+                    <p>Andrew Ng's ML Course (Coursera), Fast.ai, MIT OpenCourseWare, Google's ML Crash Course, DataCamp, Udemy</p>
+                </div>
+                <div class="resource-item">
+                    <h4>Books</h4>
+                    <p>"Hands-On ML with Scikit-Learn & TensorFlow" by Aurelien Geron, "ISLR" by James et al., "Deep Learning" by Goodfellow</p>
+                </div>
+                <div class="resource-item">
+                    <h4>Practice Platforms</h4>
+                    <p>Kaggle, LeetCode, HackerRank, Analytics Vidhya, DrivenData — great for competitions and hands-on practice</p>
+                </div>
+                <div class="resource-item">
+                    <h4>Communities</h4>
+                    <p>Reddit (r/datascience, r/MachineLearning), Stack Overflow, Towards Data Science (Medium), Twitter/X ML community</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tips -->
+        <section id="tips" class="card">
+            <h2>Preparation Tips</h2>
+            <ul>
+                <li><strong>Start with the basics</strong> — Don't jump to deep learning before understanding linear regression.</li>
+                <li><strong>Learn by doing</strong> — Every concept you study, implement it in code immediately.</li>
+                <li><strong>Work on real datasets</strong> — Go beyond toy datasets; use Kaggle, government open data, or APIs.</li>
+                <li><strong>Build end-to-end projects</strong> — From data collection to model deployment. This is what employers look for.</li>
+                <li><strong>Write about what you learn</strong> — Blogging or documenting your journey reinforces understanding.</li>
+                <li><strong>Network actively</strong> — Join meetups, attend conferences, engage in online communities.</li>
+                <li><strong>Stay updated</strong> — Follow AI research papers on arXiv and summaries on Papers With Code.</li>
+                <li><strong>Mock interviews</strong> — Practice data science interview questions covering SQL, statistics, ML, and coding.</li>
+            </ul>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 AI & Data Science Preparation Guide. Built for aspiring data scientists and AI enthusiasts.</p>
+    </footer>
+
+</body>
+</html>
